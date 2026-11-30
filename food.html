@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อาหารและของฝาก | เที่ยวบ้านเรา</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .food-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      margin: 0.75rem 0 1rem;
+      box-shadow: 0 4px 12px rgba(66, 91, 154, 0.08);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-navbar">
+    <nav class="navbar navbar-expand-lg navbar-dark py-2 px-3 px-lg-4" aria-label="เมนูหลัก">
+      <div class="container-fluid px-0">
+        <a class="navbar-brand site-brand me-4" href="index.html">เที่ยวบ้านเรา</a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarContent" aria-controls="mainNavbarContent" aria-expanded="false" aria-label="เปิดเมนู">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbarContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a href="index.html" class="nav-link site-nav-link">หน้าแรก</a></li>
+            <li class="nav-item"><a href="places.html" class="nav-link site-nav-link">ที่เที่ยว</a></li>
+            <li class="nav-item"><a href="food.html" class="nav-link site-nav-link active" aria-current="page">อาหาร</a></li>
+            <li class="nav-item"><a href="plan.html" class="nav-link site-nav-link">วางแผนเที่ยว</a></li>
+            <li class="nav-item"><a href="travel.html" class="nav-link site-nav-link">ข้อมูลการเดินทาง</a></li>
+            <li class="nav-item"><a href="login.html" class="nav-link site-nav-link">เข้าสู่ระบบ</a></li>
+          </ul>
+          <form action="places.html" method="get" class="d-flex nav-search-form mt-2 mt-lg-0" role="search">
+            <div class="input-group input-group-sm">
+              <span class="input-group-text bg-transparent border-end-0 text-light" style="border-color: rgba(255,255,255,0.22);">
+                <i class="bi bi-search"></i>
+              </span>
+              <input id="globalNavSearch" name="q" class="form-control border-start-0" type="search" placeholder="ค้นหาที่เที่ยว, จุดชมวิว..." aria-label="ค้นหาแหล่งท่องเที่ยว">
+              <button class="btn btn-nav-search px-3" type="submit">ค้นหา</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>อาหารและของฝาก</h1>
+      <p>ลิ้มรสอาหารพื้นบ้านริมอ่าว เครื่องดื่มยามเช้า และเลือกซื้อของฝากขึ้นชื่อของจังหวัดประจวบคีรีขันธ์</p>
+    </div>
+
+    <section class="card-custom">
+      <span class="tag">ของอร่อยประจำถิ่น</span>
+      <h2>อาหารพื้นถิ่น</h2>
+      <img class="food-img" src="images/pic2.png" alt="ร้านกาแฟโบราณและไข่ลวกพื้นถิ่น">
+      <p>อาหารท้องถิ่นประจวบฯ ผสานความสดใหม่ของอาหารทะเลกับรสชาติพื้นบ้านและวัตถุดิบในชุมชน เช่น มะพร้าวและสับปะรด</p>
+      <div class="info-grid">
+        <div class="sub-box">
+          <h3>มื้อเช้า &amp; เครื่องดื่ม</h3>
+          <p>กาแฟโบราณ โจ๊กท้องถิ่น และไข่ลวกอุ่นๆ ตามร้านเก่าแก่ในตัวเมือง</p>
+        </div>
+        <div class="sub-box">
+          <h3>อาหารทะเล &amp; แกงพื้นบ้าน</h3>
+          <p>อาหารทะเลสดริมอ่าว รวมถึงเมนูพื้นถิ่นอย่างแกงคั่วสับปะรดหรือแกงคั่วปลาท้องถิ่น</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card-custom">
+      <span class="tag">ผลิตภัณฑ์ชุมชน</span>
+      <h2>ของฝากจากชุมชน</h2>
+      <img class="food-img" src="images/market1.jpg" alt="ผลิตภัณฑ์แปรรูปและของฝากในตลาดชุมชน">
+      <p>ของฝากยอดนิยมของจังหวัดประจวบคีรีขันธ์ที่เหมาะซื้อกลับบ้านหรือมอบเป็นของที่ระลึก</p>
+      <div class="info-grid">
+        <div class="sub-box">
+          <h3>สับปะรดและผลไม้แปรรูป</h3>
+          <p>สับปะรดรสหวานฉ่ำ ผลไม้อบแห้ง และผลิตภัณฑ์จากมะพร้าว</p>
+        </div>
+        <div class="sub-box">
+          <h3>อาหารทะเลแปรรูปและน้ำพริก</h3>
+          <p>กะปิ กุ้งแห้ง ปลาหมึกแห้ง และน้ำพริกพื้นบ้านจากตลาดชุมชน</p>
+        </div>
+        <div class="sub-box">
+          <h3>งานหัตถกรรมและผ้าท้องถิ่น</h3>
+          <p>เครื่องสานหวาย และผ้าโขมพัสตร์เอกลักษณ์ของเมืองประจวบฯ</p>
+        </div>
+      </div>
+    </section>
+
+    <a class="btn-soft-primary" href="places.html">กลับไปดูแหล่งท่องเที่ยว</a>
+  </main>
+
+  <footer>
+    <p>แพรวา บานชื่น 023 | เที่ยวบ้านเรา · ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
